@@ -18,7 +18,6 @@ An immersive group heist script for FiveM. Infiltrate the subterranean IAA Facil
 
 ## 📦 Dependencies
 
-- [howdy-hackminigame](https://github.com/HiHowdy/howdy-hackminigame)
 - Framework: `qb-core`, `qbx_core`, or `es_extended`
 - Inventory: `ox_inventory`, `qs-inventory`, or framework inventory
 
@@ -29,7 +28,6 @@ An immersive group heist script for FiveM. Infiltrate the subterranean IAA Facil
 1. Place `sd-iaaheist` into your `resources` folder.
 2. Add to your `server.cfg`:
    ```cfg
-   ensure howdy-hackminigame
    ensure sd-iaaheist
    ```
 3. Ensure these items exist in your inventory:
